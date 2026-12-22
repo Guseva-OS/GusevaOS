@@ -1,13 +1,20 @@
-# Visual materials / Визуальные материалы
+# Guseva OS в работе / Visual materials
 
-## Published demonstrations
+## Реальный запуск / Actual system capture
 
-- [Official demonstrations page](https://osguseva.ru/demonstrations.html)
-- [Development diary with laboratory reports](https://osguseva.ru/diary.html)
+[![Рабочий стол Guseva OS в QEMU, этап 236](https://osguseva.ru/stage-236-qemu.webp)](https://osguseva.ru/launch-from-hub.html)
 
-The demonstrations page includes a concept of the future interface. A concept rendering is not a screenshot of a running system.
+Исторический кадр этапа 236. Показан экспериментальный рабочий стол, Hub и сценарий запуска терминала. Это не изображение текущей сборки.
 
-## Architecture illustrations / Архитектурные иллюстрации
+[Демонстрация / Demonstration](https://osguseva.ru/launch-from-hub.html) · [Дневник / Diary](https://osguseva.ru/diary.html)
+
+## Видение будущего интерфейса / Interface concept
+
+![Концепция будущего рабочего стола, не снимок работающей ОС](https://osguseva.ru/guseva-future-desktop.webp)
+
+**Концепт, не скриншот.** Это визуальное направление развития интерфейса.
+
+## Architecture diagrams
 
 [![Architecture overview](../architecture/overview.webp)](../architecture/README.md)
 
@@ -15,4 +22,4 @@ The demonstrations page includes a concept of the future interface. A concept re
 
 [![Orderly service lifecycle](../architecture/service-lifecycle.webp)](../architecture/README.md)
 
-These are explanatory project diagrams supplied by the owner. Actual system captures will be added after review. Diagnostic excerpts, diagrams and concepts must be labeled separately from live screenshots.
+[Official demonstrations page](https://osguseva.ru/demonstrations.html)

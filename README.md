@@ -1,89 +1,95 @@
-<p align="center">
-  <img src="assets/guseva-keynote.webp" alt="Guseva OS — Independent by design" width="100%">
-</p>
+<p align="center"><img src="assets/guseva-keynote.webp" alt="Guseva OS — Independent by design" width="100%"></p>
 
-<h1 align="center">Guseva OS</h1>
-<p align="center"><strong>Own kernel. Own language. Independent architecture.</strong></p>
-<p align="center">Собственное ядро. Собственный язык. Самостоятельная архитектура.</p>
+<p align="center"><a href="README.en.md">English version</a> · <a href="https://osguseva.ru">Официальный сайт</a> · <a href="https://osguseva.ru/diary.html">Дневник разработки</a></p>
 
-<p align="center">
-  <a href="https://osguseva.ru">Official website / Сайт</a> ·
-  <a href="https://osguseva.ru/diary.html">Development diary / Дневник</a> ·
-  <a href="architecture/README.md">Technology / Технологии</a> ·
-  <a href="reports/README.md">Test results / Испытания</a>
-</p>
+<h1 align="center">Операционная система. С собственного ядра.</h1>
+
+<p align="center">Guseva OS — независимый проект операционной системы для x86-64.<br>Собственное ядро, системный язык GSL и компонентная архитектура<br>разрабатываются как единая система.</p>
 
 ---
 
-<h2 align="center">From an idea to a working kernel.</h2>
-<p align="center">От идеи до работающего ядра.</p>
+<h2 align="center">518 из 518</h2>
+<p align="center"><strong>Последняя подтверждённая полная регрессия K8 · этап 1172</strong></p>
 
-<table>
-  <tr>
-    <td align="center" width="33%"><h1>336/336</h1><strong>K8 regression tests</strong><br><sub>Stage 1144 · no skips</sub></td>
-    <td align="center" width="33%"><h1>42/42</h1><strong>SAFE-09 software positions</strong><br><sub>Stage 1124 · hardware separate</sub></td>
-    <td align="center" width="33%"><h1>64</h1><strong>Guest lifecycle cycles</strong><br><sub>Stage 1155 · UP/QEMU</sub></td>
-  </tr>
+<table width="100%">
+<tr>
+<td align="center" width="33%"><h2>42</h2>Компилятор</td>
+<td align="center" width="34%"><h2>385</h2>Ядро</td>
+<td align="center" width="33%"><h2>91</h2>Интеграция</td>
+</tr>
+<tr><td colspan="3" align="center">518 пройдено · 0 пропущено</td></tr>
 </table>
 
-<p align="center"><sub>Reported results for the specified test revisions, not a verdict on all of KERNEL 1.0.</sub></p>
-
-## See it running / Guseva OS в работе
-
-<p align="center">
-  <a href="https://osguseva.ru/launch-from-hub.html"><img src="https://osguseva.ru/stage-236-qemu.webp" alt="Guseva OS experimental desktop and Hub, recorded QEMU test" width="100%"></a>
-</p>
-
-*Actual QEMU test capture, stage 236, November 2026. A historical demonstration of the experimental desktop, not the current build.*  
-*Кадр испытания рабочего стола в QEMU, этап 236. Историческая демонстрация, а не текущая сборка.*
-
-**[Open the demonstration / Смотреть демонстрацию →](https://osguseva.ru/launch-from-hub.html)**
+<p align="center"><a href="reports/README.md"><strong>Результаты испытаний →</strong></a> · <a href="https://osguseva.ru/diary.html">Первичный отчёт этапа 1172</a></p>
 
 ---
 
-## Built from the ground up / Технологическая основа
+## Уже работает
 
-### 01 · The kernel / Ядро
+<p align="center"><a href="https://osguseva.ru/launch-from-hub.html"><img src="https://osguseva.ru/stage-236-qemu.webp" alt="Историческая демонстрация рабочего стола Guseva OS в QEMU, этап 236" width="100%"></a></p>
 
-A custom x86-64 kernel: memory management, scheduling, IPC and resource accounting. System services operate as separate components with explicit permissions.
+**Не макет. Кадр работающей экспериментальной системы в QEMU.**
 
-Собственное ядро управляет памятью, потоками, полномочиями и ресурсами. Системные службы вынесены в отдельные компоненты.
+На этапе 236 проверен переход из рабочего стола в Hub, запуск терминала и возвращение к исходному рабочему столу. Это одна из ранних демонстраций системы; с тех пор развитие продолжилось на уровне ядра, служб и системного хранилища.
 
-[Explore the architecture / Архитектура →](architecture/README.md)
-
-### 02 · GSL / Собственный язык
-
-A system programming language developed alongside the OS, with its documented bootstrap compilation chain.
-
-GSL — системный язык проекта, на котором описываются механизмы ядра и служб.
-
-[Explore GSL / О языке →](gsl-examples/README.md)
-
-### 03 · Lifecycle / Жизненный цикл
-
-Component readiness, service dependencies, controlled termination and resource cleanup. Reported tests cover specific startup, shutdown and recovery scenarios.
-
-Запуск по готовности зависимостей, согласованное завершение служб и освобождение ресурсов — проверяемые части архитектуры.
-
-[Explore the verified milestones / Результаты →](reports/README.md)
+**[Посмотреть демонстрацию →](https://osguseva.ru/launch-from-hub.html)** · [Визуальные материалы](screenshots/README.md)
 
 ---
 
-<h2 align="center">The next milestone: physical hardware.</h2>
-<p align="center">Следующий рубеж — проверка на реальном компьютере.</p>
+## Три технологии. Одна архитектура.
 
-The project is in active development. Kernel acceptance and physical hardware testing remain separate milestones. Networking, desktop and storage capabilities remain experimental within documented profiles.
+<table width="100%">
+<tr>
+<td width="44%"><img src="assets/kernel.webp" alt="Концептуальная иллюстрация ядра Guseva OS" width="100%"></td>
+<td valign="middle" width="56%"><h3>Ядро Guseva OS</h3><strong>Полномочия вместо неограниченного доступа.</strong><p>Ядро управляет памятью, планированием, IPC и системными ресурсами. Компонент получает только явно предоставленные ему возможности. Права учитываются вместе с владельцем и жизненным циклом.</p><a href="architecture/README.md">Устройство ядра →</a></td>
+</tr>
+<tr>
+<td valign="middle"><h3>GSL</h3><strong>Собственный язык системного программирования.</strong><p>На GSL записана логика ядра и служб. Язык имеет типизированные входы, выходы, действия и ветвления. Сегодня исходники проходят через bootstrap-транслятор в C, затем Clang и компоновщик; самокомпиляция пока не реализована.</p><a href="gsl-examples/README.md">Язык и цепочка сборки →</a></td>
+<td><img src="assets/gsl.webp" alt="Концептуальная иллюстрация преобразования кода GSL" width="100%"></td>
+</tr>
+<tr>
+<td><img src="assets/services.webp" alt="Концептуальная иллюстрация независимых системных компонентов" width="100%"></td>
+<td valign="middle"><h3>Компонентная система</h3><strong>У каждой службы — собственная ответственность.</strong><p>Запуск зависит от готовности поставщиков. Для штатного завершения предусмотрены подтверждение, отзыв прав и освобождение ресурсов. Отдельно проверяются сценарии отказа службы.</p><a href="architecture/README.md">Жизненный цикл компонентов →</a></td>
+</tr>
+</table>
 
-Проект развивается одним разработчиком с использованием ИИ как инженерного инструмента. История работ, решения и результаты испытаний публикуются в официальном дневнике.
+<sub>Иллюстрации технологий — фирменные визуальные метафоры, а не фотографии оборудования или снимки выполнения.</sub>
 
-<p align="center"><strong><a href="https://osguseva.ru/diary.html">Follow the development / Следить за разработкой</a></strong> · <a href="ROADMAP.md">Roadmap</a> · <a href="CHANGELOG.md">Milestones</a></p>
+---
 
-## Collaboration / Сотрудничество
+## Не только загрузиться. Корректно завершить работу.
 
-Open to technical discussions, research collaboration and commercial proposals. Contact through the [official website](https://osguseva.ru).
+<table width="100%">
+<tr><td width="33%" align="center"><h2>64</h2>гостевых цикла<br><sub>Этап 1155</sub></td><td width="33%" align="center"><h2>54</h2>целевые проверки<br><sub>Этап 1162</sub></td><td width="34%" align="center"><h2>4</h2>целевых QEMU-сценария<br><sub>Этап 1172</sub></td></tr>
+</table>
 
-Открыт к техническим обсуждениям и коммерческим предложениям. Связь — через [официальный сайт](https://osguseva.ru).
+- **Готовность служб.** Проверены циклы запуска и завершения с учётом зависимостей.
+- **Сохранение данных.** Во время незавершённой публикации SYSTEM остановка отклоняется. После её завершения система штатно останавливается; новый запуск читает сохранённые данные.
+- **Отказоустойчивое завершение.** В этапе 1172 проверены сценарии нехватки памяти и отказа службы, включая сохранение зависимостей при неудачном завершении.
 
-<sub>Public technical presentation only. Kernel and compiler source code are not publicly distributed. The cover is a brand illustration, not a system screenshot.</sub>
+[Подробнее об испытаниях →](reports/README.md)
 
-<p align="center">© Guseva OS. All rights reserved.</p>
+## Как развивается проект
+
+| Этап | Подтверждённое достижение |
+| --- | --- |
+| 1021 | Проверка владения файловыми полномочиями, их отзыва и повторного использования |
+| 1124 | 42 из 42 позиций программной приёмки SAFE-09 |
+| 1144 | K8: 336 тестов без пропусков |
+| 1162 | Два QEMU-сценария публикации SYSTEM и холодного чтения |
+| 1172 | Полная K8: 518 тестов без пропусков, четыре целевых QEMU-сценария и штатный терминал |
+
+**Следующий рубеж — аппаратная квалификация.** Приведённые результаты относятся к соответствующим ревизиям и испытательным профилям; они не означают завершения KERNEL 1.0, проверки SMP или физического оборудования.
+
+[История этапов](CHANGELOG.md) · [Направления разработки](ROADMAP.md) · [Полный дневник](https://osguseva.ru/diary.html)
+
+---
+
+<h2 align="center">От самостоятельной разработки — к самостоятельной технологии.</h2>
+
+Проект ведёт один разработчик, используя ИИ как инженерный инструмент. Я открыто освещаю ход работ, публикую результаты испытаний и продолжаю развивать собственную архитектуру.
+
+Открыт к содержательным техническим обсуждениям и коммерческим предложениям.
+
+<p align="center"><a href="https://osguseva.ru"><strong>Официальный сайт Guseva OS →</strong></a></p>
+<p align="center"><sub>Публичная техническая презентация. Исходный код ядра и компилятора не распространяется здесь.</sub></p>
