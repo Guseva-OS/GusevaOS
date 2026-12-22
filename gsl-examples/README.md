@@ -13,6 +13,10 @@ flowchart LR
     E --> F["EFI image"]
 ```
 
+![GSL build toolchain](../architecture/build-toolchain.webp)
+
+*Illustration of the documented bootstrap chain.*
+
 ## Language notation / Конструкции языка
 
 | Construct | Meaning |

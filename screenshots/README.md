@@ -1,7 +1,18 @@
 # Visual materials / Визуальные материалы
 
-This directory is reserved for owner-reviewed screenshots of the experimental desktop, system observations and demonstrations.
+## Published demonstrations
 
-See the [official demonstrations page](https://osguseva.ru/demonstrations.html) for published visual materials.
+- [Official demonstrations page](https://osguseva.ru/demonstrations.html)
+- [Development diary with laboratory reports](https://osguseva.ru/diary.html)
 
-No reconstructed screenshot is presented as a live system capture. New images will be added after review; diagnostic excerpts and architectural diagrams will be labeled as such.
+The demonstrations page includes a concept of the future interface. A concept rendering is not a screenshot of a running system.
+
+## Architecture illustrations / Архитектурные иллюстрации
+
+[![Architecture overview](../architecture/overview.webp)](../architecture/README.md)
+
+[![GSL bootstrap toolchain](../architecture/build-toolchain.webp)](../gsl-examples/README.md)
+
+[![Orderly service lifecycle](../architecture/service-lifecycle.webp)](../architecture/README.md)
+
+These are explanatory project diagrams supplied by the owner. Actual system captures will be added after review. Diagnostic excerpts, diagrams and concepts must be labeled separately from live screenshots.

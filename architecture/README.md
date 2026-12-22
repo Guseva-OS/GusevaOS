@@ -1,5 +1,7 @@
 # Architecture / Архитектура
 
+![Architecture overview](overview.webp)
+
 The diagram is a conceptual view of responsibilities, not an exact execution or hardware routing graph.
 
 ```mermaid
@@ -28,3 +30,9 @@ flowchart TD
 Эта схема не является полным описанием ABI, реализации драйверов или политик защиты. Границы аппаратной и многопроцессорной приёмки рассматриваются отдельно.
 
 [Official development diary](https://osguseva.ru/diary.html)
+
+## Orderly service lifecycle / Штатный жизненный цикл
+
+![Conceptual service lifecycle](service-lifecycle.webp)
+
+This illustration describes an orderly path, not all failure or cancellation transitions.

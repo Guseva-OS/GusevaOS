@@ -2,11 +2,15 @@
 
 **Independent operating system · Custom x86-64 kernel · GSL programming language**
 
-[Official website / Официальный сайт](https://osguseva.ru) | [Development diary / Дневник разработки](https://osguseva.ru/diary.html) | [Organization profile](https://github.com/Guseva-OS)
+[Official website / Официальный сайт](https://osguseva.ru) · [Development diary / Дневник разработки](https://osguseva.ru/diary.html) · [Demonstrations / Демонстрации](https://osguseva.ru/demonstrations.html)
 
-Guseva OS is an independently developed operating system with its own kernel and system programming language, isolated components and capability-based resource management. The project is developed by one developer using AI-assisted engineering, documentation and testing.
+Guseva OS is an independently developed operating system with its own kernel and system programming language. The project is developed by one developer with AI-assisted engineering, documentation and testing.
 
-## Technical overview
+![Conceptual architecture of Guseva OS](architecture/overview.webp)
+
+*Conceptual overview of the system, not an exact device-routing diagram.*
+
+## Technical profile / Технический профиль
 
 | Area | Development scope |
 |---|---|
@@ -18,24 +22,40 @@ Guseva OS is an independently developed operating system with its own kernel and
 | Desktop | Experimental graphical environment |
 | Verification | Automated checks and QEMU acceptance profiles |
 
-## Documentation
+## Inside the project / Внутри проекта
 
-- [Architecture / Архитектура](architecture/README.md)
-- [Selected test results / Результаты испытаний](reports/README.md)
-- [Development milestones / История достижений](CHANGELOG.md)
-- [Roadmap / План развития](ROADMAP.md)
-- [GSL overview / Обзор языка](gsl-examples/README.md)
-- [Visual materials / Визуальные материалы](screenshots/README.md)
+| GSL toolchain | Service lifecycle |
+|---|---|
+| [![Build toolchain](architecture/build-toolchain.webp)](gsl-examples/README.md) | [![Service lifecycle](architecture/service-lifecycle.webp)](architecture/README.md) |
+| The documented GSL bootstrap build process. | Simplified orderly service lifecycle. |
 
-## Status
+## Selected milestones / Избранные результаты
 
-Active development. Published results describe specific tested configurations; they do not imply production readiness or completion of all kernel acceptance criteria. The next major objective is kernel acceptance followed by physical hardware testing.
+| Stage | Reported result |
+|---|---|
+| 1124 | 42/42 software positions in the declared SAFE-09 scope; physical qualification remains separate |
+| 1144 | K8: 336/336 tests, no skips, for the tested revision |
+| 1155 | 64 guest lifecycle cycles; dependency-aware startup |
+| 1162–1163 | Storage and service shutdown scenarios in QEMU |
+
+These figures are historical project reports, not a current full acceptance result or an independent audit.
+
+## Explore / Материалы
+
+| Section | Contents |
+|---|---|
+| [Architecture / Архитектура](architecture/README.md) | Architectural principles and illustrations |
+| [GSL / Системный язык](gsl-examples/README.md) | Language notation and compilation overview |
+| [Verification / Испытания](reports/README.md) | Selected results with scope and limitations |
+| [Visual materials / Демонстрации](screenshots/README.md) | Published demonstrations and conceptual illustrations |
+| [Roadmap / План развития](ROADMAP.md) | Development priorities |
+| [Milestones / История](CHANGELOG.md) | Selected development milestones |
 
 ## О проекте
 
 Guseva OS — самостоятельно разрабатываемая операционная система с собственным ядром, системным языком GSL, изолированными компонентами и управлением полномочиями и ресурсами.
 
-Здесь собраны общедоступные материалы для знакомства с проектом: архитектурный обзор, избранные результаты испытаний и история разработки. Актуальные подробные отчёты публикуются в официальном дневнике.
+Основная задача — завершить программную приёмку ядра и подготовить переход к испытаниям на физическом оборудовании. Публичные материалы описывают текущее направление и конкретные проверенные сценарии, а не утверждают готовность ОС к промышленной эксплуатации.
 
 Открыт к техническим обсуждениям и коммерческим предложениям. Связь — через [официальный сайт](https://osguseva.ru).
 
