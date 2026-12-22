@@ -1,26 +1,32 @@
-# Roadmap / План развития
+[Главная](./README.md) · [Архитектура](./architecture/README.md) · [GSL](./gsl-examples/README.md) · [Испытания](./reports/README.md) · [Демонстрации](./screenshots/README.md) · [План](./ROADMAP.md) · [Этапы](./CHANGELOG.md)
 
-This public roadmap describes priorities, not delivery commitments.
+# От лаборатории к реальному оборудованию
 
-## Current priority / Текущая задача
+Вместо сроков, которые сейчас невозможно обоснованно обещать, развитие построено вокруг инженерных рубежей. Переход к следующему требует своего набора доказательств.
 
-- Complete the approved kernel software acceptance criteria.
-- Run the final regression on the accepted revision.
-- Document remaining hardware qualification requirements.
+| Рубеж | Состояние | Что требуется |
+| --- | --- | --- |
+| **Программная приёмка** | В работе | Закрыть оставшиеся критерии ядра; актуальные результаты не переносить с другой ревизии |
+| **KERNEL 1.0** | Предстоит | Завершить согласованную приёмку и итоговую регрессию |
+| **Физический компьютер** | Предстоит | Подтвердить загрузку, поддерживаемые устройства, работу и завершение на реальной машине |
+| **Совместимость** | Исследование | Расширять поддержку оборудования и приложений |
 
-## Next milestone / Следующий рубеж
+## Текущая опорная точка
 
-- Boot on a dedicated physical x86-64 system.
-- Validate the supported hardware configuration and start/stop behavior.
-- Record reproducible observations and separate verified results from open questions.
+**518/518** — K8 этапа 1172. Четыре целевых QEMU-сценария и штатный терминал прошли проверку. Это результат программной ревизии, а не закрытие первого релиза.
 
-## Subsequent research / Дальнейшие направления
+[Что подтверждают испытания →](reports/README.md)
 
-- Extend driver and application support.
-- Develop the GSL toolchain and system package environment.
-- Evaluate storage optimization and controlled AI integration.
-- Investigate driver compatibility layers as a separate feasibility study.
+## Дальше — самостоятельная экосистема
 
-These directions are research goals, not available or guaranteed product capabilities.
+| Направление | Инженерный вопрос |
+| --- | --- |
+| Драйверы | Как расширять поддержку устройств без утраты компонентной изоляции? |
+| Интегратор Windows/Linux | Реализуема ли совместимость существующих драйверов через отдельный слой? Это пока идея для исследования, не заявленная возможность. |
+| GSL | Как развивать язык и инструменты, включая собственную цепочку компиляции? |
+| Хранилище | Какие механизмы организации и оптимизации данных оправданы по результатам измерений? |
+| ИИ | Где управляемая интеграция действительно полезна и не нарушает границы полномочий? |
 
-[Current development diary](https://osguseva.ru/diary.html)
+Эти задачи не являются планом поставок или обещанием сроков. Их конкретизация зависит от результатов текущего рубежа.
+
+[Дневник разработки →](https://osguseva.ru/diary.html)

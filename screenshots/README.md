@@ -1,25 +1,29 @@
-# Guseva OS в работе / Visual materials
+[Главная](../README.md) · [Архитектура](../architecture/README.md) · [GSL](../gsl-examples/README.md) · [Испытания](../reports/README.md) · [Демонстрации](../screenshots/README.md) · [План](../ROADMAP.md) · [Этапы](../CHANGELOG.md)
 
-## Реальный запуск / Actual system capture
+# Guseva OS в действии
 
-[![Рабочий стол Guseva OS в QEMU, этап 236](https://osguseva.ru/stage-236-qemu.webp)](https://osguseva.ru/launch-from-hub.html)
+Здесь показана работа системы, а не подборка декоративных рендеров.
 
-Исторический кадр этапа 236. Показан экспериментальный рабочий стол, Hub и сценарий запуска терминала. Это не изображение текущей сборки.
+## Запуск приложения из «Хаба»
 
-[Демонстрация / Demonstration](https://osguseva.ru/launch-from-hub.html) · [Дневник / Diary](https://osguseva.ru/diary.html)
+<table><tr><td width="58%"><a href="https://osguseva.ru/launch-from-hub.html"><img src="https://osguseva.ru/stage-236-qemu.webp" alt="Кадр работающего Хаба в QEMU, этап 236"></a></td><td valign="middle"><h3>Этап 236</h3><p>Реальный кадр испытательной сборки. В меню выбран встроенный пакет. Рабочий стол получает подтверждение его готовности READY.</p><strong><a href="https://osguseva.ru/launch-from-hub.html">Открыть описание демонстрации →</a></strong></td></tr></table>
 
-## Видение будущего интерфейса / Interface concept
+| Рабочий стол | Хаб | Терминал | Закрытие |
+| --- | --- | --- | --- |
+| Исходный кадр | Открыто меню | Запуск и READY | Исходный кадр восстановлен |
 
-![Концепция будущего рабочего стола, не снимок работающей ОС](https://osguseva.ru/guseva-future-desktop.webp)
+В этом испытании кадр после закрытия терминала совпал с исходным рабочим столом до пикселя. Ролик с последовательностью кадров доступен в [официальном дневнике](https://osguseva.ru/diary.html), в записи «Хаб стал отдельным окном». Это историческая демонстрация, не снимок текущей версии; встроенный терминал не доказывает оконную поддержку независимых приложений.
 
-**Концепт, не скриншот.** Это визуальное направление развития интерфейса.
+## Дальнейшие визуальные подтверждения
 
-## Architecture diagrams
+На этапе 1170 отдельно прошёл штатный desktop/QEMU: команда «ПОМОЩЬ», работа терминала, фокус и восстановление рабочего стола после закрытия. Для этого этапа здесь опубликована ссылка на отчёт, а не реконструированный скриншот.
 
-[![Architecture overview](../architecture/overview.webp)](../architecture/README.md)
+[Найти этап 1170 в дневнике →](https://osguseva.ru/diary.html)
 
-[![GSL bootstrap toolchain](../architecture/build-toolchain.webp)](../gsl-examples/README.md)
+<details>
+<summary><strong>Концепция будущего интерфейса — не рабочая сборка</strong></summary>
+<p align="center"><img src="https://osguseva.ru/guseva-future-desktop.webp" width="650" alt="Концепция будущего интерфейса, не снимок исполняемой системы"></p>
+<p>Эскиз направления дизайна. Источник: <a href="https://osguseva.ru/demonstrations.html">страница демонстраций</a>.</p>
+</details>
 
-[![Orderly service lifecycle](../architecture/service-lifecycle.webp)](../architecture/README.md)
-
-[Official demonstrations page](https://osguseva.ru/demonstrations.html)
+[Программные испытания →](../reports/README.md)

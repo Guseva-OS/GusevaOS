@@ -1,20 +1,56 @@
-# Selected verification results / Избранные результаты испытаний
+[Главная](../README.md) · [Архитектура](../architecture/README.md) · [GSL](../gsl-examples/README.md) · [Испытания](../reports/README.md) · [Демонстрации](../screenshots/README.md) · [План](../ROADMAP.md) · [Этапы](../CHANGELOG.md)
 
-Historical results summarized from project reports. They refer only to their corresponding revisions and profiles. This page is not an independent audit or an aggregate acceptance verdict.
+# Испытания: что именно проверила система
 
-| Stage | Profile | Reported outcome |
-|---|---|---|
-| 1124 | SAFE-09, software acceptance | 42/42 software positions across 8 criteria; hardware qualification remains separate |
-| 1144 | K8 regression | 336/336 tests, no skips: 41 compiler, 236 kernel, 59 integration |
-| 1155 | Service readiness, UP/QEMU | 64 guest lifecycle cycles; dependency-aware startup |
-| 1162 | System storage publication and shutdown, UP/QEMU | 54 targeted checks and two completed QEMU scenarios; persisted package verified after a fresh virtual boot |
-| 1163 | User storage and orderly service termination | 48 targeted checks and two QEMU scenarios reported; completed file operations and subsequent termination |
-| 1172 | K8 regression and SYS-03, UP/QEMU | 518/518 tests, no skips: 42 compiler, 385 kernel, 91 integration; four targeted QEMU scenarios and normal terminal passed |
+Число успешных тестов важно, только если понятно, что проверялось и к какой сборке относится результат. Здесь собраны примеры из опубликованных отчётов Guseva OS.
 
-## Scope / Границы
+## Контрольная регрессия K8
 
-- Результат K8 относится к ревизиям этапов 1144 и 1172 соответственно, а не ко всем последующим сборкам.
-- Гостевая проверка в виртуальной среде не заменяет физические испытания, проверку SMP и поведения реального накопителя при потере питания.
-- В таблице приведены отчётные результаты проекта, а не заново выполненные здесь тесты.
+<table><tr><td align="center" width="33%"><h2>42</h2>Компилятор</td><td align="center" width="34%"><h2>385</h2>Ядро</td><td align="center" width="33%"><h2>91</h2>Интеграция</td></tr><tr><td colspan="3" align="center"><h2>518 / 518</h2>Этап 1172 · 0 пропусков</td></tr></table>
 
-Detailed source: [Guseva OS development diary](https://osguseva.ru/diary.html).
+<p align="center"><img src="../assets/diagrams/k8.png" width="730" alt="Число пройденных тестов: этап 1144 — 336, этап 1170 — 500, этап 1172 — 518"></p>
+
+Это объём фактически пройденных наборов на трёх ревизиях. Он не измеряет скорость системы или процент готовности ядра.
+
+## Сценарий 1. Не потерять незавершённую запись
+
+**Этап 1162 · 54 целевые проверки · два запуска QEMU**
+
+| Шаг испытания | Наблюдение |
+| --- | --- |
+| SYSTEM публикует пакет | Публикация ещё не закончилась |
+| Запрос остановки во время публикации | IPC_FULL — остановка не начинается |
+| Публикация завершается | 22 операции WRITE и 22 FLUSH без ошибок |
+| Повтор запроса | Службы и CPU штатно остановлены |
+| Новый процесс QEMU | Пакет прочитан, сохранённые байты совпали; образ накопителя после чтения не изменён |
+
+**Что доказано:** сначала завершилась подтверждённая операция, только потом система остановилась. Холодное чтение проверено отдельно. Внезапное отключение питания этим испытанием не покрывается.
+
+## Сценарий 2. Сохранить работающие службы при отказе компонента
+
+| Проверенный профиль | Что наблюдалось |
+| --- | --- |
+| Этап 1166 · сеть | Обмен до и после восстановления, соседние компоненты сохранены |
+| Этап 1167 · ввод | После восстановления получены события клавиатуры и мыши; рабочий композитор продолжил работу |
+| Этап 1169 · накопитель | Прочитанные данные до и после совпали; RAW не изменился |
+
+Каждая строка — отдельный ограниченный UP/QEMU-сценарий, не общая гарантия восстановления всех устройств.
+
+## Сценарий 3. Остановка в неблагоприятных условиях
+
+**Этап 1172 · четыре адресных QEMU-сценария + штатный терминал · PASS**
+
+Проверялись недостаток ресурсов памяти и отказ службы. При отказе подтверждения остановки зависимости сохранялись, а фиксация незавершённого перехода не допускалась. Отдельно прошла полная K8.
+
+## Другие результаты
+
+| Этап | Результат |
+| --- | --- |
+| 1124 | 42/42 позиций программной приёмки SAFE-09 |
+| 1155 | 64 гостевых цикла жизненного цикла служб |
+| 1163 | 48 целевых проверок и два QEMU-сценария USER-хранилища и завершения |
+| 1170 | 500/500 K8, штатный desktop QEMU PASS |
+
+Итоги приведены по отчётам проекта, а не заново выполненным сторонним испытаниям. Аппаратная квалификация, SMP и полная приёмка KERNEL 1.0 остаются отдельными задачами.
+
+[Перейти к первичным отчётам →](https://osguseva.ru/diary.html) · [История развития →](../CHANGELOG.md)

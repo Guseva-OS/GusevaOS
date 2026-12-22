@@ -1,15 +1,35 @@
-# Selected milestones / Ключевые этапы
+[Главная](./README.md) · [Архитектура](./architecture/README.md) · [GSL](./gsl-examples/README.md) · [Испытания](./reports/README.md) · [Демонстрации](./screenshots/README.md) · [План](./ROADMAP.md) · [Этапы](./CHANGELOG.md)
 
-A curated historical overview, not the internal engineering changelog.
+# Как Guseva OS прошла путь от запуска до инженерной приёмки
 
-| Stage(s) | Development milestone |
-|---|---|
-| 1124 | Software acceptance of the specified SAFE-09 scope; physical qualification remains open |
-| 1132–1134 | Diagnostic accuracy, file operations and recovery scenarios |
-| 1135–1145 | Experimental networking and authenticated status diagnostics |
-| 1144 | K8 regression completed for the respective revision |
-| 1150–1155 | Service dependency and readiness management |
-| 1156–1163 | System transition and orderly storage/service shutdown scenarios |
-| 1172 | Full K8 regression (518/518 without skips) and scoped UP/QEMU shutdown scenarios under memory pressure and service failure |
+Это история ключевых достижений, а не перечень каждого коммита. Полные отчёты, включая неудачные попытки, доступны в дневнике.
 
-See [development diary](https://osguseva.ru/diary.html) for detailed reports and newer stages. No release version or complete kernel acceptance is implied by these milestones.
+## Декабрь 2026 · устойчивость и жизненный цикл
+
+| Этап | Что изменилось в проверяемых возможностях |
+| --- | --- |
+| **1172** | Полная регрессия 518/518; проверены остановки при нехватке памяти и отказе службы |
+| **1170** | 500/500 K8 и штатный графический сценарий с терминалом |
+| **1166–1171** | Ограниченные сценарии восстановления устройств и компонентов, с контролем сохранения соседних служб |
+| **1162–1163** | Запись и завершение системы, холодное чтение SYSTEM, отдельные проверки USER |
+| **1150–1155** | Согласованный запуск по READY и 64 гостевых цикла жизненного цикла |
+| **1144** | Полная K8 соответствующей ревизии: 336 тестов |
+| **1124** | 42/42 программных позиций SAFE-09 |
+
+## Ранние инженерные рубежи
+
+| Этап | Достижение |
+| --- | --- |
+| 1022 | Обработка критических исключений ядра, запись аварийной диагностики и остановка |
+| 1021 | Проверка принадлежности и жизненного цикла файловых полномочий |
+| 236 | Реальный запуск встроенного приложения через «Хаб» и восстановление рабочего стола |
+
+[Посмотреть раннюю демонстрацию →](screenshots/README.md)
+
+## Как менялся объём контрольной регрессии
+
+<p align="center"><img src="assets/diagrams/k8.png" width="730" alt="Этап 1144 — 336 тестов, 1170 — 500, 1172 — 518"></p>
+
+Результаты относятся к различным ревизиям. Это не шкала общей готовности ОС.
+
+[Полный дневник и текущие работы →](https://osguseva.ru/diary.html)

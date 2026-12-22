@@ -1,34 +1,49 @@
-# GSL / Системный язык GSL
+[Главная](../README.md) · [Архитектура](../architecture/README.md) · [GSL](../gsl-examples/README.md) · [Испытания](../reports/README.md) · [Демонстрации](../screenshots/README.md) · [План](../ROADMAP.md) · [Этапы](../CHANGELOG.md)
 
-GSL is the system programming language developed in the Guseva OS project.
+# GSL — язык, на котором строится система
 
-The documented bootstrap toolchain generates intermediate C code, uses Clang to produce object code, and links the EFI image using rust-lld together with platform-specific objects. A self-hosted toolchain is not claimed.
+GSL разрабатывается вместе с Guseva OS. На языке описывается логика ядра и системных компонентов; это не просто язык приложений поверх чужой ОС.
 
-```mermaid
-flowchart LR
-    A["GSL sources"] --> B["Python bootstrap"]
-    B --> C["Generated C"]
-    C --> D["Clang / objects"]
-    D --> E["Linker + platform objects"]
-    E --> F["EFI image"]
+## Как выглядит действие
+
+Небольшой учебный пример выбора меньшего значения. Он написан специально для этой страницы по опубликованной нотации, не является фрагментом ядра и не запускался компилятором.
+
+```text
+action minimum {
+    input a: u64;
+    input b: u64;
+    output u64;
+
+    when less(a, b) {
+        produce a;
+    } otherwise {
+        produce b;
+    }
+}
 ```
 
-![GSL build toolchain](../architecture/build-toolchain.webp)
+| Часть | Назначение |
+| --- | --- |
+| `action` | Объявление действия |
+| `input`, `output` | Типизированные входы и результат |
+| `when`, `otherwise` | Ветвление |
+| `vary`, `set` | Локальные изменяемые значения |
+| `produce` | Возврат результата |
 
-*Illustration of the documented bootstrap chain.*
+На уровне языка видна структура операции. При этом синтаксис сам по себе не доказывает корректность работы с ресурсами: формальная проверка не заявлена.
 
-## Language notation / Конструкции языка
+## Как этот язык становится ОС
 
-| Construct | Meaning |
-|---|---|
-| action | Action declaration |
-| input | Typed input |
-| output | Result type |
-| invoke | Invocation with a result |
-| vary | Mutable local value |
-| when | Conditional block |
-| produce | Return value |
+<p align="center"><img src="../assets/diagrams/toolchain.png" width="750" alt="GSL, Python-bootstrap, C, Clang, отдельные платформенные объекты, rust-lld и BOOTX64.EFI"></p>
 
-This is a descriptive language overview, not an executable sample or compiler specification. Source excerpts are published only after explicit review by the project owner.
+Сегодня язык использует bootstrap-компиляцию. Собственность языка и логики ядра не означает, что весь инструментарий уже написан на GSL: генерация C, Clang и компоновщик остаются частью рабочей цепочки.
 
-[Project website](https://osguseva.ru)
+## Что уже подтверждено
+
+<table><tr><td width="35%" align="center"><h1>42 / 42</h1>Тесты компилятора</td><td valign="middle"><strong>Этап 1172</strong><p>Часть контрольного прогона K8: 42 проверки компилятора, без пропусков. Подтверждён результат этого набора, не исчерпывающая корректность языка.</p><a href="../reports/README.md">Посмотреть состав регрессии →</a></td></tr></table>
+
+## Что предстоит развивать
+
+Собственная цепочка компиляции и самокомпиляция, расширение языка и инструментов, исследование декларативного описания ресурсных требований. Это направления развития, а не заявленные готовые свойства.
+
+[Как язык связан с ядром →](../architecture/README.md) · [Дневник разработки →](https://osguseva.ru/diary.html)

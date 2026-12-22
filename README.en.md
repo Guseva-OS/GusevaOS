@@ -25,12 +25,14 @@
 
 ## Three technologies. One architecture.
 
-<table width="100%">
-<tr><td width="44%"><img src="assets/kernel.webp" alt="Conceptual illustration of the kernel"></td><td width="56%" valign="middle"><h3>Custom kernel</h3><strong>Explicit capabilities.</strong><p>Memory, scheduling, IPC and resource accounting. Components receive explicitly granted permissions, tracked with their owner and lifetime.</p><a href="architecture/README.md">Architecture →</a></td></tr>
-<tr><td valign="middle"><h3>GSL</h3><strong>A systems language of our own.</strong><p>Typed inputs, outputs, actions and conditions describe kernel and service logic. The bootstrap translates to C, followed by Clang and linking. Self-hosting remains a future milestone.</p><a href="gsl-examples/README.md">Language and toolchain →</a></td><td><img src="assets/gsl.webp" alt="Conceptual illustration of GSL translation"></td></tr>
-<tr><td><img src="assets/services.webp" alt="Conceptual illustration of system components"></td><td valign="middle"><h3>Component architecture</h3><strong>Separation of responsibilities.</strong><p>Dependency-aware readiness, orderly shutdown, permission revocation and cleanup. Specific failure scenarios are tested separately.</p><a href="architecture/README.md">Component lifecycle →</a></td></tr>
-</table>
-<sub>Technology artwork is conceptual, not hardware photography or runtime evidence.</sub>
+| Custom kernel | GSL | Components |
+| --- | --- | --- |
+| Memory, scheduling, IPC and explicit capabilities. | Custom systems language and bootstrap toolchain. | Readiness, isolation, shutdown and recovery. |
+| [Architecture →](architecture/README.md) | [Language →](gsl-examples/README.md) | [Lifecycle →](architecture/README.md) |
+
+<p align="center"><a href="architecture/README.md"><img src="assets/diagrams/architecture.png" width="650" alt="Responsibility diagram: user components, system calls and IPC, kernel and hardware"></a></p>
+
+The technical diagram is labeled in Russian.
 
 ---
 
