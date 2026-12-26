@@ -1,0 +1,35 @@
+name: Update public stage summaries
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'reports/stages/**'
+      - 'scripts/update_public_status.py'
+      - '.github/workflows/public-status.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: public-stage-summaries
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - run: python3 scripts/update_public_status.py
+      - run: python3 scripts/update_public_status.py --check
+      - name: Commit refreshed summaries
+        run: |
+          git add -- README.md README.en.md ROADMAP.md CHANGELOG.md architecture/README.md gsl-examples/README.md screenshots/README.md reports/README.md reports/stages
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update public stage summaries'
+          git push origin HEAD:main

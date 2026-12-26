@@ -15,19 +15,15 @@
 
 ---
 
-<h2 align="center">518 из 518</h2>
-<p align="center"><strong>Контрольная регрессия K8 · этап 1172</strong></p>
+<!-- project-status:start -->
 
-<table width="100%">
-<tr>
-<td align="center" width="33%"><h2>42</h2>Компилятор</td>
-<td align="center" width="34%"><h2>385</h2>Ядро</td>
-<td align="center" width="33%"><h2>91</h2>Интеграция</td>
-</tr>
-<tr><td colspan="3" align="center">518 пройдено · 0 пропущено</td></tr>
-</table>
+**Последний опубликованный отчёт** — [этап 1357](reports/stages/1301-1400/KERNEL_STAGE_1357.md). В архиве 1306 отчётов.
 
-<p align="center"><a href="reports/README.md"><strong>Результаты испытаний →</strong></a> · <a href="https://osguseva.ru/diary.html">Первичный отчёт этапа 1172</a></p>
+**Последняя подтверждённая полная K8** — 887/887, пропусков 0. Сборка 1356, [отчёт этапа 1356](reports/stages/1301-1400/KERNEL_STAGE_1356.md).
+
+Компилятор — 45 · Ядро — 506 · Интеграция — 336.
+
+<!-- project-status:end -->
 
 ---
 

@@ -4,6 +4,12 @@
 
 Здесь показана работа системы, а не подборка декоративных рендеров.
 
+<!-- project-status:start -->
+
+**Последний опубликованный отчёт** — [этап 1357](../reports/stages/1301-1400/KERNEL_STAGE_1357.md). В архиве 1306 отчётов.
+
+<!-- project-status:end -->
+
 ## Запуск приложения из «Хаба»
 
 <table><tr><td width="58%"><a href="https://osguseva.ru/launch-from-hub.html"><img src="https://osguseva.ru/stage-236-qemu.webp" alt="Кадр работающего Хаба в QEMU, этап 236"></a></td><td valign="middle"><h3>Этап 236</h3><p>Реальный кадр испытательной сборки. В меню выбран встроенный пакет. Рабочий стол получает подтверждение его готовности READY.</p><strong><a href="https://osguseva.ru/launch-from-hub.html">Открыть описание демонстрации →</a></strong></td></tr></table>

@@ -6,9 +6,16 @@
 
 ---
 
-<h2 align="center">518 / 518</h2>
-<p align="center"><strong>Latest reported complete K8 regression · Stage 1172</strong></p>
-<table width="100%"><tr><td align="center" width="33%"><h2>42</h2>Compiler</td><td align="center" width="34%"><h2>385</h2>Kernel</td><td align="center" width="33%"><h2>91</h2>Integration</td></tr><tr><td colspan="3" align="center">518 passed · 0 skipped</td></tr></table>
+<!-- project-status:start -->
+
+**Latest published report:** [Stage 1357](reports/stages/1301-1400/KERNEL_STAGE_1357.md) · 1306 reports.
+
+**Latest confirmed full K8:** 887/887 passed, 0 skipped. Build 1356. [K8 report for stage 1356](reports/stages/1301-1400/KERNEL_STAGE_1356.md).
+
+Compiler: 45 · Kernel: 506 · Integration: 336.
+
+<!-- project-status:end -->
+
 <p align="center"><a href="reports/README.md">Verification results →</a></p>
 
 ---
