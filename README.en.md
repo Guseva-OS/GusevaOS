@@ -6,6 +6,8 @@
 
 ---
 
+## Current results
+
 <!-- project-status:start -->
 
 **Latest published report:** [Stage 1357](reports/stages/1301-1400/KERNEL_STAGE_1357.md) · 1306 reports.
@@ -43,7 +45,7 @@ The technical diagram is labeled in Russian.
 
 ---
 
-## Engineering milestones
+## Historical engineering milestones
 
 | Stage | Reported result |
 | --- | --- |
