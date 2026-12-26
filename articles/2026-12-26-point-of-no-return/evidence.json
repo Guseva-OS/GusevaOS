@@ -1,0 +1,253 @@
+{
+  "stage": 1357,
+  "release_build": 1356,
+  "cold_boots": {
+    "result": "PASS",
+    "cold_boots": 10,
+    "raw_unchanged": true,
+    "raw_sha256": "6999579c228feb384bbb9ca935ee2c806215a499556da8ab69e86a46206ea9bd",
+    "image_sha256": "97d2ef3514a8df95ca382ce5ae23f5c5e1c2d42946b61ebc2cb376ede74cfcfb",
+    "metrics_seconds": {
+      "qmp_seconds": {
+        "min": 0.592,
+        "median": 0.597,
+        "max": 0.96
+      },
+      "desktop_visible_seconds": {
+        "min": 9.281,
+        "median": 9.556,
+        "max": 10.245
+      },
+      "kernel_snapshot_seconds": {
+        "min": 3.984,
+        "median": 4.082,
+        "max": 4.717
+      },
+      "user_ready_seconds": {
+        "min": 11.726,
+        "median": 11.813,
+        "max": 12.432
+      }
+    }
+  },
+  "cold_boot_log": [
+    {
+      "run": 1,
+      "session_id": "026bd85cd63f",
+      "components": 14,
+      "faults": 0,
+      "qmp_seconds": 0.96,
+      "kernel_snapshot_seconds": 4.549,
+      "desktop_visible_seconds": 10.13,
+      "user_ready_seconds": 12.319
+    },
+    {
+      "run": 2,
+      "session_id": "16af2b101b16",
+      "components": 14,
+      "faults": 0,
+      "qmp_seconds": 0.597,
+      "kernel_snapshot_seconds": 3.984,
+      "desktop_visible_seconds": 9.686,
+      "user_ready_seconds": 11.745
+    },
+    {
+      "run": 3,
+      "session_id": "a39e73aa39fb",
+      "components": 14,
+      "faults": 0,
+      "qmp_seconds": 0.661,
+      "kernel_snapshot_seconds": 4.114,
+      "desktop_visible_seconds": 9.416,
+      "user_ready_seconds": 11.847
+    },
+    {
+      "run": 4,
+      "session_id": "4c9843db55d0",
+      "components": 14,
+      "faults": 0,
+      "qmp_seconds": 0.604,
+      "kernel_snapshot_seconds": 4.078,
+      "desktop_visible_seconds": 9.375,
+      "user_ready_seconds": 11.805
+    },
+    {
+      "run": 5,
+      "session_id": "8e43e5dfde69",
+      "components": 14,
+      "faults": 0,
+      "qmp_seconds": 0.594,
+      "kernel_snapshot_seconds": 4.717,
+      "desktop_visible_seconds": 10.245,
+      "user_ready_seconds": 12.432
+    },
+    {
+      "run": 6,
+      "session_id": "9e515bf10948",
+      "components": 14,
+      "faults": 0,
+      "qmp_seconds": 0.593,
+      "kernel_snapshot_seconds": 4.046,
+      "desktop_visible_seconds": 9.477,
+      "user_ready_seconds": 11.791
+    },
+    {
+      "run": 7,
+      "session_id": "7de9e28888ea",
+      "components": 14,
+      "faults": 0,
+      "qmp_seconds": 0.595,
+      "kernel_snapshot_seconds": 4.031,
+      "desktop_visible_seconds": 9.353,
+      "user_ready_seconds": 11.766
+    },
+    {
+      "run": 8,
+      "session_id": "ec9cec2b83b7",
+      "components": 14,
+      "faults": 0,
+      "qmp_seconds": 0.596,
+      "kernel_snapshot_seconds": 4.087,
+      "desktop_visible_seconds": 9.636,
+      "user_ready_seconds": 11.821
+    },
+    {
+      "run": 9,
+      "session_id": "7a1b76ff7d20",
+      "components": 14,
+      "faults": 0,
+      "qmp_seconds": 0.592,
+      "kernel_snapshot_seconds": 4.019,
+      "desktop_visible_seconds": 9.281,
+      "user_ready_seconds": 11.726
+    },
+    {
+      "run": 10,
+      "session_id": "38f99d8baea3",
+      "components": 14,
+      "faults": 0,
+      "qmp_seconds": 0.612,
+      "kernel_snapshot_seconds": 4.119,
+      "desktop_visible_seconds": 9.703,
+      "user_ready_seconds": 11.914
+    }
+  ],
+  "visible_latency": {
+    "session": "86ea71638bb7",
+    "image_sha256": "97d2ef3514a8df95ca382ce5ae23f5c5e1c2d42946b61ebc2cb376ede74cfcfb",
+    "visible_ms": [
+      {
+        "visible_ms": 637,
+        "reading_ms": null,
+        "ring_reads": 8,
+        "guest_pause_ms": 26.05,
+        "capture_ms": 32.37
+      },
+      {
+        "visible_ms": 561,
+        "reading_ms": 211,
+        "ring_reads": 8,
+        "guest_pause_ms": 23.6,
+        "capture_ms": 29.62
+      },
+      {
+        "visible_ms": 725,
+        "reading_ms": 201,
+        "ring_reads": 10,
+        "guest_pause_ms": 32.72,
+        "capture_ms": 40.93
+      },
+      {
+        "visible_ms": 1104,
+        "reading_ms": null,
+        "ring_reads": 14,
+        "guest_pause_ms": 45.52,
+        "capture_ms": 66.14
+      }
+    ],
+    "input_dropped": 0,
+    "rapid_clicks_sent": 6,
+    "rapid_clicks_desktop": 6
+  },
+  "k8": {
+    "result": "PASS",
+    "suites": {
+      "compiler": {
+        "result": "PASS",
+        "tests": 45,
+        "skipped": 0
+      },
+      "kernel": {
+        "result": "PASS",
+        "tests": 506,
+        "skipped": 0
+      },
+      "integration": {
+        "result": "PASS",
+        "tests": 336,
+        "skipped": 0
+      }
+    },
+    "guest_cases": [
+      {
+        "case": "command-line",
+        "result": "PASS",
+        "image_sha256": "97d2ef3514a8df95ca382ce5ae23f5c5e1c2d42946b61ebc2cb376ede74cfcfb"
+      },
+      {
+        "case": "update-rollback",
+        "result": "PASS",
+        "image_sha256": "97d2ef3514a8df95ca382ce5ae23f5c5e1c2d42946b61ebc2cb376ede74cfcfb"
+      }
+    ]
+  },
+  "file_persistence": {
+    "result": "PASS",
+    "session_ids": [
+      "2328f89919e2",
+      "783b7edb90d9"
+    ],
+    "owners": {
+      "20": 65553,
+      "22": 65551,
+      "23": 65552
+    },
+    "document": "DOCS/NEW.TXT",
+    "text": "привет",
+    "notes_unchanged": true,
+    "preview_before": "запись",
+    "preview_after": "привет",
+    "restart_kept_raw_hash": true,
+    "observer_archives": [
+      "guseva-diagnostic-20261225T210655622038Z-2328f89919e2.zip",
+      "guseva-diagnostic-20261225T210727766048Z-783b7edb90d9.zip"
+    ],
+    "image_sha256": "97d2ef3514a8df95ca382ce5ae23f5c5e1c2d42946b61ebc2cb376ede74cfcfb"
+  },
+  "rename_write_failure": {
+    "result": "PASS",
+    "operation": "rename PAPERS/MEMO.TXT to NEWER.TXT",
+    "after_reboot": "PAPERS/MEMO.TXT",
+    "content": "привет",
+    "guest_status": 18446744073709551573,
+    "failed_writes": 1,
+    "successful_writes": 0,
+    "writes_after_reboot": 0,
+    "raw_unchanged": true,
+    "image_sha256": "97d2ef3514a8df95ca382ce5ae23f5c5e1c2d42946b61ebc2cb376ede74cfcfb"
+  },
+  "terminal_restart_test_image": {
+    "result": "PASS",
+    "terminal_old": 65552,
+    "terminal_new": 131088,
+    "descriptor_old": 2,
+    "descriptor_new": 4,
+    "hub": 65551,
+    "monitor": 65553,
+    "monitor_tab_during_wait": 1,
+    "monitor_tab_after_error": 2,
+    "terminal_command": "помощь",
+    "disk_writes": 0,
+    "image_sha256": "82e8681354e1fa9dea73566656488ab0cf99e3b4d83ab786839a08e0368a1045"
+  }
+}
