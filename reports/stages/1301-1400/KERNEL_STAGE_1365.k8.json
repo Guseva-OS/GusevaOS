@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "stage": 1365,
+  "build": 1363,
+  "result": "PASS",
+  "image_sha256": "c01f960dc0d574496eff168226bfba8248272cee1b32e08df96af250e1237d74",
+  "groups": {
+    "compiler": {
+      "tests": 45,
+      "passed": 45,
+      "skipped": 0
+    },
+    "kernel": {
+      "tests": 506,
+      "passed": 506,
+      "skipped": 0
+    },
+    "integration": {
+      "tests": 336,
+      "passed": 336,
+      "skipped": 0
+    }
+  }
+}
