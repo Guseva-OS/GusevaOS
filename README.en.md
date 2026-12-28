@@ -10,7 +10,7 @@
 
 <!-- project-status:start -->
 
-**Latest published report:** [Stage 1449](reports/stages/1401-1500/KERNEL_STAGE_1449.md) · 1398 reports.
+**Latest published report:** [Stage 1450](reports/stages/1401-1500/KERNEL_STAGE_1450.md) · 1399 reports.
 
 **Latest confirmed full K8:** 890/890 passed, 0 skipped. Build 1442. [K8 report for stage 1445](reports/stages/1401-1500/KERNEL_STAGE_1445.md).
 
