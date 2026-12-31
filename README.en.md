@@ -10,7 +10,7 @@
 
 <!-- project-status:start -->
 
-**Latest published report:** [Stage 1605](reports/stages/1601-1700/KERNEL_STAGE_1605.md) · 1551 reports.
+**Latest published report:** [Stage 1606](reports/stages/1601-1700/KERNEL_STAGE_1606.md) · 1552 reports.
 
 **Latest confirmed full K8:** 895/895 passed, 0 skipped. Build 1603. [K8 report for stage 1603](reports/stages/1601-1700/KERNEL_STAGE_1603.md).
 
