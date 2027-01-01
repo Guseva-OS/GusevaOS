@@ -8,6 +8,6 @@
 
 SHA-256 образа ядра `2403c1038f87e7aff6f03b5ff3e00b0f65e10c4df14ad9287fbdca5e2e72a36a`, установочного образа `3fd1af222786f81fec9df5fa5dcbd285d97d88a33992bb321755587df1298dc6`. Машинные результаты и журналы сохранены в рабочем архиве. Код ОС не менялся. K8 на этом этапе не запускалась. Физическая установка на Toshiba HDWD110 и причина единичного тайм-аута 1690 остаются открытыми.
 
-Изменения. `CHANGELOG.md` +4/−0, `docs/roadmap/PRODUCT_ROADMAP.md` +3/−1. Добавлены этот отчёт (11 строк) и `docs/reports/control-center/GUSEVA-INSTALLER-1710.md` (5 строк). Временный сценарий повтора и артефакты QEMU сохранены в TEMP.
+Изменения. `CHANGELOG.md` +4/−0, `docs/roadmap/PRODUCT_ROADMAP.md` +3/−1. Добавлены этот отчёт (13 строк) и `docs/reports/control-center/GUSEVA-INSTALLER-1710.md` (5 строк). Временный сценарий повтора и артефакты QEMU сохранены в TEMP.
 
 PRE Office Git `1fe309f663b1dde18d2f519bc8c024d110f22199`.
