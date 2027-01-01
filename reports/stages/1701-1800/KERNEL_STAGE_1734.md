@@ -10,6 +10,6 @@
 
 Код сборки установщика `40e6abd8b0c1`. SHA-256 образа `f98d1125ad8238578c9bf16db2649870633e2112cdd54ec5184ec8d8f36ecb98`. Пакет основной системы, резерв и образ USER совпадают со сборкой 1730. Машинные результаты сохранены в рабочем архиве.
 
-Изменены `src/installer/uefi_installer.S` (+6/−1), `CHANGELOG.md` (+4/−0) и `docs/roadmap/PRODUCT_ROADMAP.md` (+2/−0). Добавлены этот отчёт (15 строк) и `docs/reports/control-center/GUSEVA-INSTALLER-1734.md` (5 строк).
+Изменены `src/installer/uefi_installer.S` (+7/−1), `CHANGELOG.md` (+4/−0) и `docs/roadmap/PRODUCT_ROADMAP.md` (+2/−0). Добавлены этот отчёт (15 строк) и `docs/reports/control-center/GUSEVA-INSTALLER-1734.md` (5 строк).
 
 PRE Office Git `30c6a16e18f42d7aa1da9d194b92a9580cce476c`.
