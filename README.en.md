@@ -10,9 +10,9 @@
 
 <!-- project-status:start -->
 
-**Latest published report:** [Stage 1695](reports/stages/1601-1700/KERNEL_STAGE_1695.md) · 1641 reports.
+**Latest published report:** [Stage 1696](reports/stages/1601-1700/KERNEL_STAGE_1696.md) · 1642 reports.
 
-**Latest confirmed full K8:** 895/895 passed, 0 skipped. Build 1679. [K8 report for stage 1679](reports/stages/1601-1700/KERNEL_STAGE_1679.md).
+**Latest confirmed full K8:** 895/895 passed, 0 skipped. Build 1696. [K8 report for stage 1696](reports/stages/1601-1700/KERNEL_STAGE_1696.md).
 
 Compiler: 45 · Kernel: 511 · Integration: 339.
 
