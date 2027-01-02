@@ -13,6 +13,6 @@
 
 Проверка выполнена без USB с 8 ГиБ ОЗУ. SHA-256 образа ядра `2403c1038f87e7aff6f03b5ff3e00b0f65e10c4df14ad9287fbdca5e2e72a36a`. Результат относится к разовому отказу записи в QEMU. Физический диск, потеря питания и K8 на этом этапе не проверялись. Код ОС и установщика не менялся.
 
-Изменены `CHANGELOG.md` (+4/−0), `docs/roadmap/PRODUCT_ROADMAP.md` (+3/−1) и `docs/structure/INSTALLER.md` (+1/−1). Добавлены этот отчёт (17 строк) и `docs/reports/control-center/GUSEVA-INSTALLER-1736.md` (5 строк). Машинные результаты сохранены в рабочем архиве.
+Изменены `CHANGELOG.md` (+4/−0), `docs/roadmap/PRODUCT_ROADMAP.md` (+3/−1) и `docs/structure/INSTALLER.md` (+1/−1). Добавлены этот отчёт (18 строк) и `docs/reports/control-center/GUSEVA-INSTALLER-1736.md` (5 строк). Машинные результаты сохранены в рабочем архиве.
 
 PRE Office Git `f9463255a112e19c01109811c93647404fffc44e`.
